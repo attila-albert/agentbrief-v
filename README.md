@@ -8,12 +8,12 @@ Agents do their best work when the task is small and the finish line is clear. S
 
 ## Install
 
-    v install attila_albert.agentbrief
+    v install attila-albert.agentbrief
 
 ## Use
 
 ```v
-import attila_albert.agentbrief
+import attila-albert.agentbrief
 
 b := agentbrief.Brief{ goal: "Add a dark mode switch", context: "Vweb app, theme in static/theme.css", done_when: "The switch flips the theme and survives a reload", out_of_scope: "Only the theme file changes", files: "static/theme.css", checks: "v test . and a screenshot in both themes" }
 problems := agentbrief.check(b)
